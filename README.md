@@ -4,6 +4,8 @@ A CRM lookup finds two open deals for the north team. The response says only `Ma
 
 The core uses an in-memory SQLite database, deterministic response formatting and exact checks. All accounts, amounts and access grants are synthetic. A fixture supplies a trusted principal. In an application, derive that identity from the authenticated session. The SQL query joins each deal to the principal's grants and never selects private notes.
 
+![A count hides two permitted deals. After reviewing the change to detailed replies, replay all five requests and advance staging only if both access and detail checks pass.](docs/architecture.svg)
+
 ## Run the exercise
 
 Python 3.10 or newer is sufficient. Run these commands from this folder.
@@ -42,21 +44,6 @@ Pass `--root PATH` to each command to choose a separate run directory. Use one w
 | `test_crm.py` | Tests data visibility, diagnosis, failed repairs, version checks and later regressions. |
 | `requirements.txt`, `requirements-opik.txt` | Document the core runtime and pin the optional SDK. |
 | `.gitignore` | Keeps generated runs, databases and environments out of source control. |
-
-```mermaid
-flowchart LR
-    A[Five CRM requests] --> B[SQLite lookup with grants]
-    B --> C[Response and tool spans]
-    C --> D{Missing details only?}
-    D -->|Yes| E[Review proposed diff]
-    D -->|Access issue| F[Stop]
-    E -->|Approve digest| G[Replay all five requests]
-    G -->|Any failure| F
-    G -->|All pass| H[Versioned local blueprint]
-    H --> I[Local staging pointer]
-    I --> J[Verify locked cases]
-    J -. Optional .-> K[Opik and Ollama]
-```
 
 ## Optional Opik integration
 

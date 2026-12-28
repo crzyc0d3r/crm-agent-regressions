@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="984" viewBox="0 0 960 984" role="img" aria-labelledby="title description">
+  <title id="title">From a missing CRM answer to a verified local blueprint</title>
+  <desc id="description">In the north team’s open-deal request, SQLite retrieves Cedar and Orbit, but the response only reports a count. All five requests respect access grants and three omit deal details. Stop on any access violation. Review the change from count to details, approve its exact digest and replay the five requests. Only a successful replay can advance local staging. Verification reruns the locked cases before optional Opik evaluation.</desc>
+  <defs>
+    <style>
+      text { font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif; text-anchor: middle; fill: #f1f5fc; }
+      .heading { font-size: 29px; font-weight: 700; letter-spacing: -.6px; }
+      .label { font-size: 24px; font-weight: 650; letter-spacing: -.3px; }
+      .detail { font-size: 20px; fill: #c0cfe2; }
+      .route { font-size: 19px; font-weight: 600; }
+      .mint { fill: #57e0cb; }
+      .blue { fill: #8eb5ff; }
+      .orange { fill: #ffad79; }
+      .dark { fill: #10213a; }
+      .terminal { fill: #dae8fa; }
+      .paper { fill: #203249; stroke: #849db9; stroke-width: 2; }
+      .green-panel { fill: #103633; stroke: #347d74; stroke-width: 1.5; }
+      .blue-panel { fill: #192e50; stroke: #466a9d; stroke-width: 1.5; }
+      .wire { fill: none; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+      .alert { fill: none; stroke: #ffad79; stroke-width: 3; stroke-dasharray: 8 8; stroke-linecap: round; }
+    </style>
+    <g id="pass" stroke="#57e0cb">
+      <circle r="17" fill="#103633" stroke-width="2"/>
+      <path class="wire" d="M-7 0l5 5 10-11"/>
+    </g>
+    <g id="fail" stroke="#ffad79">
+      <circle r="17" fill="#402d29" stroke-width="2"/>
+      <path class="wire" d="M-6-6 6 6M6-6-6 6"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="958" height="982" rx="24" fill="#101b2a" stroke="#304157" stroke-width="2"/>
+
+  <rect class="terminal" x="264" y="24" width="432" height="60" rx="30"/>
+  <g transform="translate(310 54)" class="wire" stroke="#168d82">
+    <circle cx="-4" cy="-4" r="11"/>
+    <path d="M4 4l11 11M-8-4h8M-4-8v8"/>
+  </g>
+  <text x="505" y="62" class="label dark">Diagnose five CRM requests</text>
+  <path class="wire" stroke="#c1d4ea" d="M480 85v18"/>
+  <path d="M473 100h14l-7 12z" fill="#c1d4ea"/>
+  <text x="480" y="145" class="heading">One trace · Open deals for the north team</text>
+  <text x="243" y="191" class="label mint">Lookup span</text>
+  <text x="715" y="191" class="label blue">Response span</text>
+
+  <g transform="translate(62 208)">
+    <rect class="green-panel" width="362" height="94" rx="13"/>
+    <path d="M0 47H362M78 0v94M210 0v94" stroke="#347d74" stroke-width="1.5"/>
+    <g class="route">
+      <text x="39" y="31" class="mint">D01</text>
+      <text x="144" y="31">Cedar</text>
+      <text x="286" y="31">USD 4200</text>
+      <text x="39" y="78" class="mint">D02</text>
+      <text x="144" y="78">Orbit</text>
+      <text x="286" y="78">USD 7800</text>
+    </g>
+  </g>
+  <path class="wire" stroke="#8eb5ff" d="M437 254h120"/>
+  <path d="M554 247v14l12-7z" fill="#8eb5ff"/>
+  <text x="499" y="238" class="route blue">count</text>
+  <path class="blue-panel" d="M598 210h234q15 0 15 15v44q0 15-15 15H675l-25 20v-20h-52q-15 0-15-15v-44q0-15 15-15Z"/>
+  <text x="715" y="256" class="heading">Matches: 2</text>
+  <text x="243" y="335" class="detail">SQLite returns two permitted rows.</text>
+  <text x="715" y="335" class="detail">The reply drops every deal field.</text>
+
+  <path d="M60 369h269m302 0h269" stroke="#304157" stroke-width="2"/>
+  <text x="480" y="376" class="route">Across all five requests</text>
+  <text x="243" y="423" class="label mint">5 pass the access check</text>
+  <text x="715" y="423" class="label orange">3 fail the detail check</text>
+  <g>
+    <use xlink:href="#pass" x="123" y="463"/>
+    <use xlink:href="#pass" x="183" y="463"/>
+    <use xlink:href="#pass" x="243" y="463"/>
+    <use xlink:href="#pass" x="303" y="463"/>
+    <use xlink:href="#pass" x="363" y="463"/>
+    <use xlink:href="#fail" x="595" y="463"/>
+    <use xlink:href="#fail" x="655" y="463"/>
+    <use xlink:href="#fail" x="715" y="463"/>
+    <use xlink:href="#pass" x="775" y="463"/>
+    <use xlink:href="#pass" x="835" y="463"/>
+  </g>
+  <path class="wire" stroke="#57e0cb" d="M243 497v8q0 17 17 17h122q17 0 17 17"/>
+  <path d="M392 536h14l-7 12z" class="mint"/>
+  <path class="wire" stroke="#8eb5ff" d="M715 497v8q0 17-17 17H578q-17 0-17 17"/>
+  <path d="M554 536h14l-7 12z" class="blue"/>
+
+  <rect class="paper" x="265" y="552" width="430" height="99" rx="16"/>
+  <text x="480" y="586" class="label">Review the proposed change</text>
+  <text x="400" y="624" class="label blue">count</text>
+  <path d="M451 616h48" class="wire" stroke="#c1d4ea"/>
+  <path d="M496 609v14l12-7z" fill="#c1d4ea"/>
+  <text x="565" y="624" class="label mint">details</text>
+  <path class="alert" d="M93 463H67q-18 0-18 18v39q0 18 18 18h51q15 0 15 15"/>
+  <path d="M126 551h14l-7 12z" class="orange"/>
+  <text x="133" y="596" class="route orange">Access issue?</text>
+  <text x="133" y="625" class="detail">Stop diagnosis.</text>
+  <path class="alert" d="M696 601h38"/>
+  <path d="M731 594v14l12-7z" class="orange"/>
+  <text x="837" y="593" class="route orange">Stale proposal?</text>
+  <text x="837" y="622" class="detail">Diagnose again.</text>
+
+  <path class="wire" stroke="#c1d4ea" d="M480 652v57"/>
+  <path d="M473 706h14l-7 12z" fill="#c1d4ea"/>
+  <text x="606" y="691" class="route">Approve the digest</text>
+  <rect class="green-panel" x="265" y="722" width="430" height="86" rx="16"/>
+  <text x="480" y="755" class="label">Replay all five requests</text>
+  <text x="480" y="786" class="detail">Do both checks pass for every reply?</text>
+  <path class="alert" d="M696 765h38"/>
+  <path d="M731 758v14l12-7z" class="orange"/>
+  <text x="825" y="726" class="route orange">Any failure</text>
+  <text x="838" y="764" class="detail">Keep staging</text>
+  <text x="838" y="791" class="detail">unchanged.</text>
+  <path class="wire" d="M480 809v38" stroke="#57e0cb"/>
+  <path d="M473 844h14l-7 12z" class="mint"/>
+  <text x="550" y="838" class="route mint">All pass</text>
+  <rect class="terminal" x="191" y="860" width="578" height="56" rx="28"/>
+  <text x="355" y="896" class="label dark">Version the blueprint</text>
+  <path d="M494 888h37" class="wire" stroke="#10213a"/>
+  <path d="M528 881v14l12-7z" class="dark"/>
+  <text x="647" y="896" class="label dark">Stage locally</text>
+  <text x="480" y="955" class="detail">Verify the locked cases before optional Opik and Ollama evaluation.</text>
+</svg>
